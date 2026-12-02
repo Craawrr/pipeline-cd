@@ -1,11 +1,9 @@
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Nowa wersja programu w Jenkinsie!");
+        String[] imiona = {"Piotr", "Anna", "Jan", "Leszek"};
 
-        for (int i = 1; i <= 10; i++) {
-            if (i % 2 == 0) {
-                System.out.println("Parzysta liczba: " + i);
-            }
+        for (int i = 0; i < imiona.length; i++) {
+            System.out.println(i + 1 + ". " + imiona[i]);
         }
     }
 }
